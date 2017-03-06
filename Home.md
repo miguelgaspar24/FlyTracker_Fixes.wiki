@@ -27,6 +27,7 @@ This fix has been developed for those who have already data tracked by previous 
 - If any errors occur during the patch, an error box will show up, informing the user of how many errors happened, and in which of the attempted patched folders those errors occurred. The user should then look for a log entitled 'error_log.txt' where a trace of the error can be found. After any error has been redressed, the user should delete the error log(s) to get the success message box.
   
 
-Within FlyTracker MultiFix, there are also a couple of helper scripts:
+Within FlyTracker Patch, there are also a couple of helper scripts:
 - 'truncator': if the user needs, for some reason, to revert their *-feat.mat files back to a format without any relative features, they can load the desired 'feat' variable into Matlab's workspace, set the 'folder' variable to the location of that file, and the corresponding file will be truncated to include only personal features.
-- 'matrix_comparison': if the user suspects that somewhere along the patching process pre-existing data relating to personal features has been altered, this script will compare the personal features of the *-feat.mat file before and after patching (provided the user kept a copy of the files before attempting to patch), returning a value of 1 if, and only if, every single value of the personal features are identical.
+- 'matrix_comparison': is used to compare the personal and environmental features before and after the patch (provided the user kept a copy of the files before attempting to patch), in order to verify that patching did not alter previously existing data. Returns a value of 1 if, and only if, every single value of the personal features are identical.
+
