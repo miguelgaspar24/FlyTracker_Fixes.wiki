@@ -21,9 +21,11 @@ This fix has been developed for those who have already data tracked by previous 
 1. After downloading and extracting the patch folder to your directory of choice.
 2. Open 'main_patch.m'.
 3. Set the 'folderspath' variable to the path where you have your videos and FlyTracker output folders that you wish to patch:     folderspath = 'I:\HAVE\FLYTRACKER\FOLDERS\HERE\'
-4. Run the script:
+4. Run the script.
+
 - If the patch is successful, a message box will appear telling  the user everything went smoothly.
 - If any errors occur during the patch, an error box will show up, informing the user of how many errors happened, and in which of the attempted patched folders those errors occurred. The user should then look for a log entitled 'error_log.txt' where a trace of the error can be found. After any error has been redressed, the user should delete the error log(s) to get the success message box.
+  
 
 Within FlyTracker MultiFix, there are also a couple of helper scripts:
 - 'truncator': if the user needs, for some reason, to revert their *-feat.mat files back to a format without any relative features, they can load the desired 'feat' variable into Matlab's workspace, set the 'folder' variable to the location of that file, and the corresponding file will be truncated to include only personal features.
