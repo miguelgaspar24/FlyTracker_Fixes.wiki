@@ -41,4 +41,5 @@ In order to use JAABA for classification on experiments that have more than two 
 * "Tracking Data File Name";
 * "Output/Score File Name";
 * "file.perframedir" Value, which is accessed by clicking on the "Advanced" button.
+
 This means that any classifier you apply in JAABA will apply only for that specific pair of animals; moreover, the scores files exported from JAABA will be in the form of "scores_[BehaviorName]_n_m.mat", which means that if you classify all three pairs, you will generate three different scores files for each behavior you classify.
